@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.parquet
+data/
+reports/
+.DS_Store
